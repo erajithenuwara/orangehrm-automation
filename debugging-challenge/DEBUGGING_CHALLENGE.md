@@ -84,10 +84,3 @@ passed, followed by the full suite (`mvn test`) to confirm the other three
 test classes — which depend on `LoginPage.loginAs()` as their first step —
 passed as well.
 
-## How to reproduce this yourself
-
-1. Open `src/main/java/com/qa/orangehrm/pages/LoginPage.java`.
-2. Change `By.name("username")` to `By.name("user-name")`.
-3. Run `mvn test` and capture the failing output/screenshot for your report.
-4. Revert the change and re-run `mvn test` to capture the passing output.
-5. Use both captures as your before/after evidence for Step 7.
