@@ -74,7 +74,7 @@ private final By usernameField = By.name("username");
 No other file needed to change. Because the locator lived in exactly one
 place (`LoginPage`, per the Page Object Model), fixing it there immediately
 fixed all five dependent tests — this is the direct payoff of the framework
-design described in Step 5: a UI/locator change (risk R-02) is a one-line
+design: a UI/locator change is a one-line
 fix instead of a find-and-replace across every test file.
 
 ## 5. Verification
